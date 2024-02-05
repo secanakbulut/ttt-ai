@@ -10,13 +10,14 @@
 
 <main class="wrap">
   <h1>ttt-ai</h1>
-  <p class="sub">tic tac toe with a small ai. you play X.</p>
+  <p class="sub">tic tac toe with a minimax opponent. you play X.</p>
 
   <div class="row">
     <label for="diff">difficulty</label>
     <select id="diff">
       <option value="easy">easy (random)</option>
-      <option value="medium" selected>medium (blocks and wins)</option>
+      <option value="medium">medium (blocks and wins)</option>
+      <option value="hard" selected>hard (minimax)</option>
     </select>
   </div>
 
@@ -34,7 +35,18 @@
     <button class="cell" data-i="8" aria-label="cell 9"></button>
   </div>
 
-  <button id="resetBtn">new round</button>
+  <div class="tally">
+    <span>wins <b id="wins">0</b></span>
+    <span>losses <b id="losses">0</b></span>
+    <span>draws <b id="draws">0</b></span>
+  </div>
+
+  <div class="actions">
+    <button id="resetBtn">new round</button>
+    <button id="clearBtn" class="ghost">reset tally</button>
+  </div>
+
+  <p class="note">on hard the AI is solved. best you can do is a draw.</p>
 </main>
 
 <script src="script.js"></script>
