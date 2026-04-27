@@ -1,5 +1,7 @@
 # ttt-ai
 
+![](docs/screenshot.png)
+
 tic tac toe but with a minimax ai you cannot beat.
 
 i wrote this because every "ai opponent" tic tac toe i ever saw online was either trivially beatable or just random. minimax on a 3x3 grid is small enough to fully solve in the browser, so on hard the best a human can do is draw. that is the whole point.
